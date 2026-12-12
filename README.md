@@ -1,16 +1,26 @@
 # Ahmed Mansour
 
 
+
+
 **Full-stack developer and data analyst.** I build web systems that businesses run on, and I read the data they produce.
+
+
 
 
 React · TypeScript · Next.js · Node.js · PostgreSQL · Supabase · Python · SQL · Excel
 
 
+
+
 El Mansoura, Egypt, working remotely · [LinkedIn](https://www.linkedin.com/in/ahmed-mansour-600aba321)
 
 
+
+
 ## What I've built
+
+
 
 
 | Project | What it does | Stack | Link |
@@ -25,8 +35,14 @@ El Mansoura, Egypt, working remotely · [LinkedIn](https://www.linkedin.com/in/a
 | **E-commerce sales analysis** | Sales breakdowns and charts from a store dataset. | Python, Excel, Chart.js | [repo](https://github.com/ahmedeissa11/ecommerce-sales-analysis) |
 
 
+
+
 ## Now
 
 
+
+
 Studying Artificial Intelligence and Cybersecurity at Delta University for Science and Technology. Open to remote full-stack and data work.
+
+
 
